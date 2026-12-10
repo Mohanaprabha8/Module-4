@@ -29,7 +29,7 @@ print("Number of lines not starting with 'T':", count)
 ## Output
 
 ```
-3
+Number of lines not starting with 'T': 3
 ```
 ## Result
 Thus, the Python program to count lines in story.txt not starting with 'T' was written, executed, and verified successfully.
